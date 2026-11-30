@@ -9,7 +9,7 @@ public class BaseLibrary {
 	
 	public void launchUrl() {
 		driver = new ChromeDriver();
-		driver.get("file:///C:/Users/HP/Desktop/QA/Project/login-application/index.html");
+		driver.get("https://bhombahadur-hub.github.io/login-application/");
 		driver.manage().window().maximize();
 	}
 
