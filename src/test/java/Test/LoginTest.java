@@ -31,6 +31,7 @@ public class LoginTest extends BaseLibrary{
 		ob.clickonSubmit();
 		String message = ob.getWelcomeMessage();
 		Assert.assertEquals(message, "Welcome, standard_user!");
+		System.out.println("Test complete");
 	}
 	@Test(priority=2)
 	public void invalidUsername() {
@@ -39,6 +40,7 @@ public class LoginTest extends BaseLibrary{
 		ob.clickonSubmit();
 		String message = ob.getErrorMessage();
 		Assert.assertEquals(message, "Invalid Credentials. Try again.");
+		System.out.println("Test complete");
 	}
 	@Test(priority=3)
 	public void invalidPassword() {
@@ -47,6 +49,7 @@ public class LoginTest extends BaseLibrary{
 		ob.clickonSubmit();
 		String message = ob.getErrorMessage();
 		Assert.assertEquals(message, "Invalid Credentials. Try again.");
+		System.out.println("Test complete");
 	}
 	
 	
