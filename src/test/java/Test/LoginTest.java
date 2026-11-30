@@ -3,7 +3,6 @@ package Test;
 import org.testng.Assert;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
 import BaseLibrary.BaseLibrary;
@@ -24,7 +23,7 @@ public class LoginTest extends BaseLibrary{
 		driver.quit();
 	}
 	
-	@Test(priority=1)
+	@Test
 	public void validUsernamePassword() {
 		ob.enterUsername("username_bomby");
 		ob.enterPassword("password_bomby");
@@ -33,7 +32,7 @@ public class LoginTest extends BaseLibrary{
 		Assert.assertEquals(message, "Welcome, standard_user!");
 		System.out.println("Test complete");
 	}
-	@Test(priority=2)
+	@Test
 	public void invalidUsername() {
 		ob.enterUsername("invalid_username");
 		ob.enterPassword("password_bomby");
@@ -42,7 +41,7 @@ public class LoginTest extends BaseLibrary{
 		Assert.assertEquals(message, "Invalid Credentials. Try again.");
 		System.out.println("Test complete");
 	}
-	@Test(priority=3)
+	@Test
 	public void invalidPassword() {
 		ob.enterUsername("username_bomby");
 		ob.enterPassword("invalid_password");
